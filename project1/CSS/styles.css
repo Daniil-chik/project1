@@ -1,0 +1,417 @@
+.header {
+width: 1600px;
+height: 80px;
+display: flex;
+align-items: center;
+}
+
+.header-title {
+padding-left: 200px;}
+
+.header-studio {
+padding-left: 100px;
+cursor: pointer;
+}
+
+
+.header-pages {
+padding-left: 50px;}
+
+.header-mail {
+padding-left: 340PX;}
+
+.header-tell {
+padding-left: 50px;}
+
+.service-box {
+background-color: #2f303a;
+width: 1600px;
+height: 600px;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 20px;
+text-align: center;
+}
+
+.service-title {
+font: 900 44px / 1.36364 "Roboto", sans-serif;
+letter-spacing: 0.06em;
+color: #ffffff;
+width: 696px;
+height: 120px;
+padding-top: 150px;
+}
+
+.service-button {
+width: 216px;
+height: 50px;
+font: 700 16px / 1.875 "Roboto", sans-serif;
+letter-spacing: 0.06em;
+text-align: center;
+background-color: #00bcd4;
+color: #fff;
+border: none;
+border-radius: 5px;
+
+}
+
+.service-button:hover{
+background-color: #18a7d4;    
+}
+
+.Characteristics-box {
+width: 1170px;
+height: 98px;
+display: flex;
+align-items: center;
+padding-left: 200px;
+}
+
+.Characteristics-first-box {
+width: 270px;
+height: 98px;
+padding-top: 24px;
+padding-left: 30px;
+}
+
+.Characteristics-first-title {
+width: 270px;
+height: 16px;
+font: 700 14px "Roboto", sans-serif;
+letter-spacing: 0.03em;
+text-transform: uppercase;
+color: #212121;
+}
+
+.Characteristics-first-content {
+width: 270px;
+height: 72px;
+font: 400 14px / 1.71429 "Roboto", sans-serif;
+ letter-spacing: 0.03em;
+color: #757575;
+}
+
+.Characteristics-second-box {
+width: 270px;
+height: 74px;
+padding-left: 30px;
+}
+
+.Characteristics-second-title {
+width: 270px;
+height: 16px;
+font: 700 14px "Roboto", sans-serif;
+letter-spacing: 0.03em;
+text-transform: uppercase;
+color: #212121;
+
+}
+
+.Characteristics-second-content {
+width: 270px;
+height: 48px;
+font: 400 14px / 1.71429 "Roboto", sans-serif;
+letter-spacing: 0.03em;
+color: #757575;
+}
+
+.Characteristics-third-box {
+width: 270px;
+height: 74px;
+padding-left: 30px;
+}
+
+.Characteristics-third-title {
+width: 270px;
+height: 16px;
+font: 700 14px "Roboto", sans-serif;
+letter-spacing: 0.03em;
+text-transform: uppercase;
+color: #212121;
+}
+
+.Characteristics-third-content {
+width: 270px;
+height: 48px;
+font: 400 14px / 1.71429 "Roboto", sans-serif;
+letter-spacing: 0.03em;
+color: #757575;
+}
+
+.Characteristics-fourth-box {
+width: 270px;
+height: 98px;
+padding-top: 24px;
+padding-left: 30px;
+}
+
+.Characteristics-fourth-title{
+width: 270px;
+height: 16px;
+font: 700 14px "Roboto", sans-serif;
+letter-spacing: 0.03em;
+text-transform: uppercase;
+color: #212121;
+}
+
+.Characteristics-fourth-content {
+width: 270px;
+height: 72px;
+font: 400 14px / 1.71429 "Roboto", sans-serif;
+letter-spacing: 0.03em;
+color: #757575;
+}
+
+.classes-box {
+width: 1170px;
+height: 386px;
+padding-top: 100px;
+}
+
+.classes-title {
+font: 700 36px "Roboto", sans-serif;
+letter-spacing: 0.03em;
+text-align: center;
+color: #212121;
+padding-left: 450px;
+}
+    
+.classes-content-box {
+display: flex;
+text-align: center;
+padding-top: 50px;
+}
+
+.classes-content1{
+width: 370px;
+height: 294px;
+padding-left: 230px;
+}
+
+.classes-content2{
+width: 370px;
+height: 294px;
+padding-left: 30px;
+}
+
+.classes-content3 {
+width: 370px;
+height: 294px;
+padding-left: 30px;
+}
+
+.team-box{
+width: 1600px;
+height: 648px;
+background: #f5f4fa;
+margin-top: 300px;
+text-align: center;
+}
+
+.team-title {
+font: 700 36px "Roboto", sans-serif;
+letter-spacing: 0.03em;
+text-align: center;
+color: #212121;
+padding-top: 100px;
+}
+
+.team-profile-box {
+width: 1170px;
+height: 368px;
+display: flex;
+gap: 20px;
+text-align: center;
+margin-left: 230px;
+}
+
+.team-profile-1 {
+border-radius: 0 0 4px 4px;
+width: 270px;
+height: 368px;
+box-shadow: 0 2px 1px 0 rgba(0, 0, 0, 0.2), 0 1px 1px 0 rgba(0, 0, 0, 0.14), 0 1px 3px 0 rgba(0, 0, 0, 0.12);
+background: #fff;
+}
+
+.team-photo-1 {
+width: 270px;
+height: 260px;
+}
+
+.team-name-1 {
+font: 500 16px "Roboto", sans-serif;
+letter-spacing: 0.03em;
+text-align: center;
+color: #212121;
+}
+
+.team-position-1 {
+font: 400 16px "Roboto", sans-serif;
+letter-spacing: 0.03em;
+text-align: center;
+color: #757575;
+padding-top: 10px;
+}
+
+.team-profile-2 {
+border-radius: 0 0 4px 4px;
+width: 270px;
+height: 368px;
+box-shadow: 0 2px 1px 0 rgba(0, 0, 0, 0.2), 0 1px 1px 0 rgba(0, 0, 0, 0.14), 0 1px 3px 0 rgba(0, 0, 0, 0.12);
+background: #fff;
+}
+
+.team-photo-2 {
+width: 270px;
+height: 260px;
+
+}
+
+.team-name-2 {
+font: 500 16px "Roboto", sans-serif;
+letter-spacing: 0.03em;
+text-align: center;
+color: #212121;
+
+}
+
+.team-position-2 {
+font: 400 16px "Roboto", sans-serif;
+letter-spacing: 0.03em;
+text-align: center;
+color: #757575;
+}
+
+.team-profile-3 {
+border-radius: 0 0 4px 4px;
+width: 270px;
+height: 368px;
+box-shadow: 0 2px 1px 0 rgba(0, 0, 0, 0.2), 0 1px 1px 0 rgba(0, 0, 0, 0.14), 0 1px 3px 0 rgba(0, 0, 0, 0.12);
+background: #fff;
+}
+
+.team-photo-3 {
+width: 270px;
+height: 260px;
+}
+
+.team-name-3 {
+font: 500 16px "Roboto", sans-serif;
+letter-spacing: 0.03em;
+text-align: center;
+color: #212121;
+}
+
+.team-position-3 {
+font: 400 16px "Roboto", sans-serif;
+letter-spacing: 0.03em;
+text-align: center;
+color: #757575;
+}
+
+.team-profile-4 {
+border-radius: 0 0 4px 4px;
+width: 270px;
+height: 368px;
+box-shadow: 0 2px 1px 0 rgba(0, 0, 0, 0.2), 0 1px 1px 0 rgba(0, 0, 0, 0.14), 0 1px 3px 0 rgba(0, 0, 0, 0.12);
+background: #fff;
+}
+
+.team-photo-4 {
+width: 270px;
+height: 260px;
+}
+
+.team-name-4 {
+font: 500 16px "Roboto", sans-serif;
+letter-spacing: 0.03em;
+text-align: center;
+color: #212121;
+}
+
+.team-position-4 {
+font: 400 16px "Roboto", sans-serif;
+letter-spacing: 0.03em;
+text-align: center;
+color: #757575;
+}
+
+.footer {
+width: 1600px;
+height: 252px;
+background: #2f303a;
+padding-left: 230px;
+}
+
+.footer-name {
+font: 700 26px "Raleway", sans-serif;
+color: #fff;
+}
+
+.adress {
+width: 231px;
+height: 81px;
+}
+
+.adress-title {
+font: 400 14px / 1.71429 "Roboto", sans-serif;
+letter-spacing: 0.03em;
+color: #fff;
+}
+
+.adress-mailto {
+font: 400 14px / 1.71429 "Roboto", sans-serif;letter-spacing: 0.03em;
+color: rgba(255, 255, 255, 0.6);
+}
+
+.adress-tel {
+font: 400 14px / 1.71429 "Roboto", sans-serif;
+letter-spacing: 0.03em;
+color: rgba(255, 255, 255, 0.6)
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
